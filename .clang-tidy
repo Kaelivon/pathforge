@@ -1,0 +1,13 @@
+Checks: >
+  performance-*,
+  bugprone-*,
+  clang-analyzer-*,
+  -llvm-header-guard,
+  -readability-magic-numbers,
+  -readability-identifier-naming,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-exception-escape
+
+WarningsAsErrors: ''
+HeaderFilterRegex: ''
+FormatStyle: file
